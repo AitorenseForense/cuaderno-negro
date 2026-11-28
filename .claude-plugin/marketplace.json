@@ -1,0 +1,5 @@
+{
+  "name": "cuaderno-negro",
+  "owner": { "name": "AitorenseForense" },
+  "plugins": [{ "name": "cuaderno-negro", "source": "./", "description": "Tema de cuaderno negro para Claude: negro, papel y rojo sangre, inspirado en Death Note" }]
+}
